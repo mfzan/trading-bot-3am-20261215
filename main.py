@@ -4,7 +4,8 @@ with either money or relationships.
 
 The bot reports in like a real 3 AM alert -- timestamp first, the
 damage second -- then confesses it has committed long-term to a coin
-it only just met. Writes the single line to /output/entry.txt.
+it only just met. Kept tight enough to scan half-asleep: 129 chars.
+Writes the single line to /output/entry.txt.
 """
 
 import os
@@ -12,7 +13,7 @@ import os
 # The confession, in three beats: when, what went wrong, and the
 # relationship status nobody asked for.
 TIMESTAMP = "3:04 AM status: "
-BLUNDER = "sold the dip, bought the top, and somehow I'm now "
+BLUNDER = "sold the dip, bought the top, and I'm now "
 COMMITMENT = (
     "in a committed long-term relationship "
     "with a coin I met 11 minutes ago."
